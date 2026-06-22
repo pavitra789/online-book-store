@@ -1,0 +1,152 @@
+:root {
+    --primary-color: #2d3436;
+    --accent-color: #f39c12;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #2d3436 0%, #636e72 100%);
+    min-height: 500px;
+    padding: 80px 0;
+}
+
+.category-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+}
+
+.book-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15) !important;
+}
+
+.book-card .card-img-top {
+    transition: transform 0.3s;
+}
+
+.book-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.page-header {
+    background: linear-gradient(135deg, #2d3436 0%, #636e72 100%);
+}
+
+.breadcrumb {
+    background: transparent;
+    padding: 0;
+}
+
+.breadcrumb-item a {
+    color: #f39c12;
+    text-decoration: none;
+}
+
+.btn-warning {
+    background-color: #f39c12;
+    border-color: #f39c12;
+    color: #fff;
+}
+
+.btn-warning:hover {
+    background-color: #e67e22;
+    border-color: #e67e22;
+    color: #fff;
+}
+
+.btn-outline-warning {
+    color: #f39c12;
+    border-color: #f39c12;
+}
+
+.btn-outline-warning:hover {
+    background-color: #f39c12;
+    border-color: #f39c12;
+    color: #fff;
+}
+
+.text-warning {
+    color: #f39c12 !important;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+footer a:hover {
+    color: #f39c12 !important;
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+    transition: background 0.3s;
+}
+
+.social-icons a:hover {
+    background: #f39c12;
+}
+
+.table thead th {
+    background-color: #2d3436;
+    color: #fff;
+    border: none;
+}
+
+.newsletter-section .input-group {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.newsletter-section .form-control {
+    border-radius: 0;
+    border: none;
+    padding: 12px 20px;
+}
+
+.newsletter-section .btn {
+    border-radius: 0;
+}
+
+footer {
+    background: linear-gradient(135deg, #2d3436 0%, #636e72 100%);
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 400px;
+        padding: 60px 0;
+    }
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+}
